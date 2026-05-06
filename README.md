@@ -4,6 +4,8 @@ Official code for our accepted ICML 2026 paper:
 
 **Delving into Non-Exchangeability for Conformal Prediction in Graph-Structured Multivariate Time Series**
 
+![image](assets/scale_framework.png)
+
 SCALE (Spectral Conformal prediction via wAveLEt transform) studies conformal prediction under non-exchangeability in graph-structured multivariate time series.
 
 SCALE is a two-stage project for uncertainty-aware spatiotemporal forecasting:
@@ -118,3 +120,9 @@ For adding new models, changing backbones, or modifying SGWT details, start with
 - `conformal_model/scale/arch/spec_decoupled_components.py`
 - `conformal_model/scale/arch/backbones/`
 - `conformal_model/scale/arch/spectral/`
+
+## Acknowledgement
+We sincerely appreciate the great contribution of the following works:
+
+- [CoREL](https://github.com/andreacini/corel)
+
